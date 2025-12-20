@@ -1,4 +1,4 @@
-# Hi, I'm Shadid 
+# Hi, I'm Shadid :D
 
 I am a data analytics and machine learning enthusiast with hands-on experience in Python, SQL, and data-driven projects. I enjoy working on real-world problems, exploring datasets, building models, and translating insights into meaningful outcomes.
 
