@@ -1,26 +1,34 @@
-# Vegetation Condition Monitoring
+# Data Analytics & Machine Learning Portfolio
 
-## Overview
+A collection of Python-based analytics projects by Shadid, covering business analytics, environmental monitoring and healthcare-related programming. The portfolio demonstrates data preparation, exploratory analysis, predictive modelling, evaluation and visual communication.
 
-A supervised machine learning project that explores vegetation condition classification using labelled data retrieved from a SQLite database.
+## Projects
 
-## Approach
+| Project | Focus | Methods |
+| --- | --- | --- |
+| [CloudCore Revenue Forecasting](cloudcore-revenue-forecasting/) | Regional and product-level sales analysis | Gradient boosting regression, lag features, revenue visualisation |
+| [Vegetation Condition Monitoring](vegetation-condition-monitoring/) | Vegetation condition classification | SQLite, preprocessing, PCA, SMOTE, classifier comparison |
+| [Heart Condition Risk Assessment](heart-condition-risk-assessment/) | Educational risk assessment application | Rule-based prediction, input validation, CSV storage, visualisation |
 
-- Retrieve training and test tables using SQLite and pandas.
-- Inspect missing values, duplicates and attribute types; scale numerical features and encode categorical features.
-- Apply principal component analysis (PCA) and SMOTE to address class imbalance.
-- Compare k-nearest neighbours, decision tree, Gaussian naive Bayes and random forest using grid search and stratified cross-validation.
-- Evaluate on a held-out validation set using accuracy, precision, recall, F1-scores and confusion matrices; export predictions from the two selected models.
+## Technical skills demonstrated
 
-## Limitations and next steps
+- Python, pandas and NumPy
+- Data cleaning, feature engineering and exploratory data analysis
+- Regression, classification and model evaluation with scikit-learn
+- SQLite data retrieval, PCA and imbalanced-data handling
+- Matplotlib, Seaborn and Jupyter Notebook
 
-The supplied notebook has no saved evaluation outputs, and its database is missing. Model scores and the best-performing classifier therefore cannot be verified. For stronger cross-validation, fit preprocessing and SMOTE separately within each training fold using a pipeline. The current dummy-data fallback does not match the later expected target column (`class`); the original database is required for the intended workflow.
+## Getting started
 
-## Tools
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
 
-Python, pandas, NumPy, SQLite, scikit-learn, imbalanced-learn, Matplotlib, Seaborn.
+Open a project's notebook from its own directory. The CloudCore and vegetation notebooks require original datasets that are not included in this repository; see their individual READMEs for details. The dependency list is a starting point, not a tested or pinned environment.
 
-## Files and execution
+These projects are educational work. Original notebook code and saved outputs are retained; limitations and potential improvements are described in each project README.
 
-- [Vegetation classification notebook](vegetation_classification.ipynb)
-- Required input: `Assignment2025S2.sqlite` with `train` and `test` tables (not supplied). Place an authorised copy beside the notebook before running it.
+## Author
+
+Shadid | [GitHub profile](https://github.com/Shadid703)
