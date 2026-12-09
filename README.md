@@ -1,34 +1,31 @@
-# Data Analytics & Machine Learning Portfolio
+# CloudCore Revenue Forecasting
 
-A collection of Python-based analytics projects by Shadid, covering business analytics, environmental monitoring and healthcare-related programming. The portfolio demonstrates data preparation, exploratory analysis, predictive modelling, evaluation and visual communication.
+## Overview
 
-## Projects
+An exploratory business analytics project that uses historical sales data to model revenue by region and product, examine regional growth and compare product performance.
 
-| Project | Focus | Methods |
-| --- | --- | --- |
-| [CloudCore Revenue Forecasting](cloudcore-revenue-forecasting/) | Regional and product-level sales analysis | Gradient boosting regression, lag features, revenue visualisation |
-| [Vegetation Condition Monitoring](vegetation-condition-monitoring/) | Vegetation condition classification | SQLite, preprocessing, PCA, SMOTE, classifier comparison |
-| [Heart Condition Risk Assessment](heart-condition-risk-assessment/) | Educational risk assessment application | Rule-based prediction, input validation, CSV storage, visualisation |
+## Approach
 
-## Technical skills demonstrated
+- Sort sales records by region, product, year and quarter; construct lag and moving-average features.
+- Encode categorical variables and train a gradient boosting regressor.
+- Compare actual and predicted revenue using MAE and R².
+- Visualise regional revenue and growth and summarise product-level performance.
 
-- Python, pandas and NumPy
-- Data cleaning, feature engineering and exploratory data analysis
-- Regression, classification and model evaluation with scikit-learn
-- SQLite data retrieval, PCA and imbalanced-data handling
-- Matplotlib, Seaborn and Jupyter Notebook
+## Recorded results
 
-## Getting started
+The original notebook reports MAE of AUD 4,205.89 and R² of 0.9842. These are retained historical outputs, not independently reproduced results.
 
-```bash
-pip install -r requirements.txt
-jupyter notebook
-```
+## Limitations and next steps
 
-Open a project's notebook from its own directory. The CloudCore and vegetation notebooks require original datasets that are not included in this repository; see their individual READMEs for details. The dependency list is a starting point, not a tested or pinned environment.
+The rolling revenue feature includes current-period revenue (the target), creating target leakage. The random train/test split is also unsuitable for establishing future-period forecasting performance. Shift the rolling feature before calculation and use chronological validation before interpreting model performance. The notebook's percentage labelled forecast accuracy is a relative-error-derived score, not a standard accuracy metric; regional bias is not formally established.
 
-These projects are educational work. Original notebook code and saved outputs are retained; limitations and potential improvements are described in each project README.
+## Tools
 
-## Author
+Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn.
 
-Shadid | [GitHub profile](https://github.com/Shadid703)
+## Files and execution
+
+- [Revenue forecasting notebook](revenue_forecasting.ipynb)
+- Required input: `cloudcore-sales-data.csv` (not supplied). Place an authorised copy beside the notebook before running it.
+
+The notebook generates revenue prediction and regional performance charts. Do not publish source data without permission.
